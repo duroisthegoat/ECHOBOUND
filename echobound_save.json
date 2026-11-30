@@ -1,0 +1,25 @@
+{
+    "player": {
+        "name": "Keeper",
+        "team": [
+            {
+                "name": "Aquava",
+                "level": 2,
+                "xp": 20,
+                "hp": 143,
+                "max_hp": 143,
+                "atk": 71,
+                "def": 97,
+                "spd": 57
+            }
+        ],
+        "coins": 160,
+        "captures": 0
+    },
+    "wins": 2,
+    "location": 0,
+    "items": {
+        "Potion": 3
+    },
+    "boss_cleared": 0
+}
